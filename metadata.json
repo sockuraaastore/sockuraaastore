@@ -1,0 +1,6 @@
+{
+  "name": "sockuraaa",
+  "description": "A Digikala-style online shop for buying socks, featuring a comprehensive admin panel for products, categories, comments, support tickets, and sales logs, with cart checkout, categories, reviews, and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
